@@ -1,0 +1,188 @@
+{
+  "train_rows": 200000,
+  "test_rows": 100000,
+  "raw_rows": 300000,
+  "raw_columns": 37,
+  "missing_by_column": {
+    "battery_cycle_life": 5814,
+    "resale_value_pct_3yr": 9160,
+    "infotainment_screen_inch": 4608,
+    "annual_sales_units": 3017,
+    "customer_rating": 5908
+  },
+  "missing_total": 28507,
+  "duplicate_vehicle_ids": 1,
+  "exact_duplicate_rows_removed": 1,
+  "clean_rows": 299999,
+  "clean_columns": 48,
+  "total_sales_units": 2323303050.0,
+  "sales_nonmissing": 296982,
+  "rating_nonmissing": 294091,
+  "year_min": 2018,
+  "year_max": 2026,
+  "manufacturers": 200,
+  "models": 17980,
+  "categories": 15,
+  "regions": 7,
+  "manufacturing_countries": 10,
+  "battery_types": 5,
+  "avg_price_usd": 64950.524191147306,
+  "median_price_usd": 42812.55,
+  "avg_range_km": 324.4599081996939,
+  "median_range_km": 338.0,
+  "avg_rating": 4.087414949794451,
+  "median_rating": 4.1,
+  "avg_battery_kwh": 78.2390256634189,
+  "median_battery_kwh": 63.33,
+  "avg_dc_charging_kw": 152.36844089480297,
+  "median_dc_charging_kw": 138.7,
+  "avg_dc_fast_min": 21.081236604122015,
+  "median_dc_fast_min": 20.1,
+  "revenue_proxy_usd": 117024081227291.02,
+  "top_manufacturer": {
+    "name": "AmpereWorks",
+    "sales": 13736241.0,
+    "share_pct": 0.5912375916693261,
+    "records": 1565,
+    "avg_price_usd": 66635.41285623003,
+    "avg_range_km": 324.1180191693291,
+    "avg_rating": 4.096564136125655
+  },
+  "top_category": {
+    "name": "Two-Wheeler Scooter",
+    "sales": 259647705.0,
+    "share_pct": 11.17580011785376,
+    "records": 29478,
+    "avg_price_usd": 2546.979051496031,
+    "avg_range_km": 104.95827396702626,
+    "avg_rating": 4.087863818886735
+  },
+  "top_battery": {
+    "name": "NMC",
+    "sales": 783281459.0,
+    "share_pct": 33.71413208449066,
+    "records": 101508,
+    "avg_price_usd": 65127.58895771762,
+    "avg_range_km": 324.2396845568822,
+    "avg_rating": 4.084626753129242
+  },
+  "top_region": {
+    "name": "South Asia",
+    "sales": 335261562.0,
+    "share_pct": 14.430384447693985,
+    "records": 43107,
+    "avg_price_usd": 64796.29964738906,
+    "avg_range_km": 325.40175609529774,
+    "avg_rating": 4.083795119411111
+  },
+  "top_country": {
+    "name": "China",
+    "sales": 237384272.0,
+    "share_pct": 10.217533696260588,
+    "records": 30142,
+    "avg_price_usd": 65474.80188607259,
+    "avg_range_km": 325.3764912746334,
+    "avg_rating": 4.08982475764355
+  },
+  "top_use_case": {
+    "name": "Family Daily Use",
+    "sales": 919055525.0,
+    "share_pct": 39.55814223202608,
+    "records": 103102,
+    "avg_price_usd": 49296.79033423212,
+    "avg_range_km": 372.364340167989,
+    "avg_rating": 4.088341938163907
+  },
+  "range_first_year": 323.9860679263334,
+  "range_last_year": 325.49157831686136,
+  "range_change_km": 1.5055103905279452,
+  "sales_first_year": 256767516.0,
+  "sales_last_year": 255695571.0,
+  "sales_year_min": 2021,
+  "sales_year_max": 2019,
+  "best_battery_durability": "Solid-State",
+  "best_battery_degradation": 7.415853716344331,
+  "best_battery_cycle_life": 2997.550920779158,
+  "top5_manufacturer_share_pct": 2.8171549983546056,
+  "top10_manufacturer_share_pct": 5.555088648465382,
+  "corr_price_range": 0.27752989562519076,
+  "corr_battery_range": 0.26660085384778603,
+  "corr_price_sales": -0.12410547450510584,
+  "corr_rating_price": -0.0014421248029124257,
+  "sales_p99": 59940.380000000005,
+  "sales_max": 1066612.0,
+  "sales_over_100k_records": 797,
+  "sales_over_100k_share_pct": 5.094457823743657,
+  "checks": {
+    "manufacturer": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "category": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "battery": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "region": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "manufacturing_country": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "model_year": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "use_case": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "price_band": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "range_band": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "rating_band": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    },
+    "charging_band": {
+      "records_sum": 299999,
+      "sales_sum": 2323303050.0,
+      "sales_diff_vs_total": 0.0
+    }
+  },
+  "best_rated_category": {
+    "name": "Pickup Truck",
+    "rating": 4.093502928027203,
+    "records": 16178
+  },
+  "best_rated_use_case": {
+    "name": "Commercial Delivery",
+    "rating": 4.089009589737076,
+    "records": 32107
+  },
+  "best_rated_battery": {
+    "name": "Solid-State",
+    "rating": 4.091023001836281,
+    "records": 21096
+  }
+}
